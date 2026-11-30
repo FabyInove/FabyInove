@@ -1,0 +1,76 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,StrikeOut,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Escuro,Jost,78,&H00D5E8F2,&H00D5E8F2,&H00090A0E,&H00090A0E,0,0,0,0,100,100,0,0,1,3,0,2,90,90,300,1
+Style: Claro,Jost,78,&H0009090E,&H0009090E,&H00D5E8F2,&H00D5E8F2,0,0,0,0,100,100,0,0,1,0,0,2,90,90,300,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:00.05,0:00:00.75,Escuro,,0,0,0,,O que eu
+Dialogue: 0,0:00:00.75,0:00:01.73,Escuro,,0,0,0,,não faço como
+Dialogue: 0,0:00:01.73,0:00:03.30,Escuro,,0,0,0,,terapeuta e oraculista.
+Dialogue: 0,0:00:03.75,0:00:04.67,Escuro,,0,0,0,,Eu não faço
+Dialogue: 0,0:00:04.67,0:00:06.08,Escuro,,0,0,0,,previsão de futuro.
+Dialogue: 0,0:00:06.53,0:00:07.76,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:00:07.76,0:00:08.93,Claro,,0,0,0,,eu investigo o
+Dialogue: 0,0:00:08.93,0:00:10.22,Claro,,0,0,0,,que está regendo
+Dialogue: 0,0:00:10.22,0:00:11.06,Claro,,0,0,0,,a pessoa,
+Dialogue: 0,0:00:11.06,0:00:12.17,Claro,,0,0,0,,o campo dela,
+Dialogue: 0,0:00:12.17,0:00:13.14,Claro,,0,0,0,,no momento.
+Dialogue: 0,0:00:13.59,0:00:15.37,Escuro,,0,0,0,,Não respondo questões
+Dialogue: 0,0:00:15.37,0:00:17.36,Escuro,,0,0,0,,de relacionamento, tipo:
+Dialogue: 0,0:00:17.36,0:00:18.58,Escuro,,0,0,0,,ele me traiu,
+Dialogue: 0,0:00:18.58,0:00:19.79,Escuro,,0,0,0,,ela me traiu.
+Dialogue: 0,0:00:20.24,0:00:21.58,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:00:21.58,0:00:22.86,Claro,,0,0,0,,eu verifico se
+Dialogue: 0,0:00:22.86,0:00:25.19,Claro,,0,0,0,,há compatibilidade energética
+Dialogue: 0,0:00:25.19,0:00:26.46,Claro,,0,0,0,,entre o casal.
+Dialogue: 0,0:00:26.91,0:00:27.97,Escuro,,0,0,0,,Não vejo sexo
+Dialogue: 0,0:00:27.97,0:00:28.71,Escuro,,0,0,0,,de bebê.
+Dialogue: 0,0:00:29.16,0:00:30.32,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:00:30.32,0:00:31.54,Claro,,0,0,0,,eu recomendo que
+Dialogue: 0,0:00:31.54,0:00:32.70,Claro,,0,0,0,,a minha cliente
+Dialogue: 0,0:00:32.70,0:00:33.99,Claro,,0,0,0,,faça um ultrassom
+Dialogue: 0,0:00:33.99,0:00:35.02,Claro,,0,0,0,,e o pré-natal
+Dialogue: 0,0:00:35.02,0:00:36.00,Claro,,0,0,0,,com o médico
+Dialogue: 0,0:00:36.00,0:00:37.04,Claro,,0,0,0,,que a atende.
+Dialogue: 0,0:00:37.49,0:00:38.72,Escuro,,0,0,0,,Não verifico se
+Dialogue: 0,0:00:38.72,0:00:40.40,Escuro,,0,0,0,,a pessoa está grávida.
+Dialogue: 0,0:00:40.85,0:00:42.08,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:00:42.08,0:00:43.38,Claro,,0,0,0,,eu recomendo que
+Dialogue: 0,0:00:43.38,0:00:44.35,Claro,,0,0,0,,ela faça um
+Dialogue: 0,0:00:44.35,0:00:45.78,Claro,,0,0,0,,teste de gravidez.
+Dialogue: 0,0:00:46.23,0:00:47.93,Escuro,,0,0,0,,Não vejo situações
+Dialogue: 0,0:00:47.93,0:00:49.33,Escuro,,0,0,0,,sobre doenças.
+Dialogue: 0,0:00:49.33,0:00:51.04,Escuro,,0,0,0,,Eu não sou médica.
+Dialogue: 0,0:00:51.04,0:00:52.98,Escuro,,0,0,0,,Eu sou radiestesista,
+Dialogue: 0,0:00:52.98,0:00:55.08,Escuro,,0,0,0,,terapeuta e oraculista.
+Dialogue: 0,0:00:55.53,0:00:56.73,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:00:56.73,0:00:57.99,Claro,,0,0,0,,eu recomendo que
+Dialogue: 0,0:00:57.99,0:00:58.93,Claro,,0,0,0,,a pessoa vá
+Dialogue: 0,0:00:58.93,0:00:59.82,Claro,,0,0,0,,ao médico.
+Dialogue: 0,0:01:00.27,0:01:01.45,Escuro,,0,0,0,,Não verifico se
+Dialogue: 0,0:01:01.45,0:01:02.95,Escuro,,0,0,0,,a pessoa vai morrer,
+Dialogue: 0,0:01:02.95,0:01:04.21,Escuro,,0,0,0,,nem quanto tempo
+Dialogue: 0,0:01:04.21,0:01:05.46,Escuro,,0,0,0,,de vida ela tem,
+Dialogue: 0,0:01:05.46,0:01:06.52,Escuro,,0,0,0,,porque eu não
+Dialogue: 0,0:01:06.52,0:01:07.46,Escuro,,0,0,0,,sou dona do
+Dialogue: 0,0:01:07.46,0:01:08.90,Escuro,,0,0,0,,destino de ninguém.
+Dialogue: 0,0:01:09.35,0:01:10.57,Claro,,0,0,0,,Ao invés disso,
+Dialogue: 0,0:01:10.57,0:01:11.67,Claro,,0,0,0,,eu vejo quais
+Dialogue: 0,0:01:11.67,0:01:13.42,Claro,,0,0,0,,energias estão trazendo
+Dialogue: 0,0:01:13.42,0:01:14.84,Claro,,0,0,0,,problemas de saúde
+Dialogue: 0,0:01:14.84,0:01:16.33,Claro,,0,0,0,,para aquela pessoa.
+Dialogue: 0,0:01:16.78,0:01:18.17,Escuro,,0,0,0,,Quer entender como
+Dialogue: 0,0:01:18.17,0:01:19.18,Escuro,,0,0,0,,eu trabalho?
+Dialogue: 0,0:01:19.18,0:01:20.45,Escuro,,0,0,0,,Me envie CLAREZA
+Dialogue: 0,0:01:20.45,0:01:21.40,Escuro,,0,0,0,,no direct e
+Dialogue: 0,0:01:21.40,0:01:22.34,Escuro,,0,0,0,,eu te mando
+Dialogue: 0,0:01:22.34,0:01:23.29,Escuro,,0,0,0,,o link para
+Dialogue: 0,0:01:23.29,0:01:24.94,Escuro,,0,0,0,,entender como funciona
+Dialogue: 0,0:01:24.94,0:01:25.76,Escuro,,0,0,0,,a sessão.
