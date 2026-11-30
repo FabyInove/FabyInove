@@ -152,7 +152,7 @@ A história é uma **aproximação de câmera**. Começamos longe, com um pêndu
 **Texto**
 - Título: **Agora que você entende melhor como funciona...**
 - Apoio: *talvez queira descobrir o que uma sessão de radiestesia pode investigar sobre o momento que está vivendo.*
-- Botão/selo: **Conheça a Sessão de Clareza → link na bio**
+- Botão/selo: **Sessão de Clareza: me envie CLAREZA no direct e eu te mando o link para entender como funciona a sessão.**
 - Assinatura: Faby Oliveira · Magia de Dona Menina
 
 **Visual:** mesma mesa do slide 8, agora acolhedora e iluminada de forma mais quente e mais aberta, com o pêndulo repousando sobre o veludo, a vela acesa e espaço livre para o texto. Primeiro plano de luz suave. Sensação de "a porta está aberta".
@@ -186,7 +186,7 @@ E aqui vai o que eu faço questão de dizer com clareza: o movimento tem explica
 
 Por isso a presença importa tanto. E por isso, na sessão, ele nunca decide por você. Ele abre perguntas. Quem escolhe o que fazer com elas é você.
 
-✨ Se ficou curiosidade em saber o que uma sessão pode investigar sobre o momento que você está vivendo, conheça a **Sessão de Clareza**. O link está na bio.
+✨ Se ficou curiosidade em saber o que uma sessão pode investigar sobre o momento que você está vivendo, me envie a palavra **CLAREZA** no direct e eu te mando o link para você entender como funciona a **Sessão de Clareza**.
 
 Me conta nos comentários: o que você achava que fazia o pêndulo se mover?
 
@@ -210,5 +210,5 @@ Me conta nos comentários: o que você achava que fazia o pêndulo se mover?
 **Pontos para você decidir**
 1. O slide 5 é intencionalmente franco. Se você preferir um tom menos explícito, dá para suavizar a caixa para: *"É uma leitura radiestésica: uma forma de interpretar e refletir."* Eu recomendo manter a versão atual, porque é ela que diminui a resistência de quem é cética.
 2. Preciso saber se você quer **Faby aparecendo** (slide 7) ou só as mãos.
-3. A Sessão de Clareza tem nome oficial, valor ou duração que devam aparecer? Deixei só o nome e "link na bio".
+3. A Sessão de Clareza tem nome oficial, valor ou duração que devam aparecer? O CTA agora é "envie CLAREZA no direct".
 4. As imagens: posso gerar no Canva (se o Canva estiver conectado ao seu perfil) ou deixar os prompts prontos para Gemini/Midjourney e montar o layout depois.
