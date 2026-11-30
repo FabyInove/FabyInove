@@ -56,11 +56,11 @@ def page(n, theme, body, label="", last=False):
 
 # 1 — CAPA
 page(1, "ivory", f"""
-<img class="abs" src="../assets/faby_cutout.png" style="left:-160px;top:0;width:1380px">
-<div class="abs" style="left:96px;right:96px;top:812px">
-  <div style="font-size:24px;letter-spacing:.3em;color:{GOLD_D};text-transform:uppercase;margin-bottom:26px">Radiestesia · Pêndulo</div>
+<img class="abs" src="../assets/cover_foto2.png" style="left:0;top:0;width:1080px">
+<div class="abs" style="left:96px;right:96px;top:742px">
+  <div style="font-size:24px;letter-spacing:.3em;color:{GOLD_D};text-transform:uppercase;margin-bottom:24px">Radiestesia · Pêndulo</div>
   <h1 style="font-size:112px;line-height:.98">Como um pêndulo consegue <em>se mover?</em></h1>
-  <div class="sup" style="margin-top:30px;font-size:38px;color:#4a3f36">A resposta não é mágica.</div>
+  <div class="sup" style="margin-top:30px;font-size:38px;color:#4a3f36">Deslize e entenda, sem mistério.</div>
 </div>""", "")
 
 # 2 — QUEBRA
